@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ismip7-scalars
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/ismip/ismip7-scalar-processing/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 7af18edb52a9dcaca18ecdc7d26212d20f432b1fe8d83380634d186f98125e75
+  sha256: 59439732d9470ca8bb434e92ed479b2c0a03f2053344f522b1545f4bb9c3a23b
 
 build:
   number: 0
